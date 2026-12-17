@@ -1,6 +1,6 @@
 ## Hola, soy Erick Grados 👋
 
-Desarrollador **.NET** en Lima, Perú. Llevo más de 7 años desarrollando software, casi siempre en empresas de **logística, comercio exterior e industria**.
+Soy desarrollador **.NET** con más de 8 años de experiencia creando sistemas para empresas de **logística, comercio exterior e industria** en Lima, Perú.
 
 - Trabajo sobre todo con **C#, ASP.NET MVC, .NET Core, Web API y SQL Server**.
 - Me gustan las **integraciones**: APIs REST y SOAP, servicios de Windows que sincronizan datos, y conexiones con **SAP Business One** (Service Layer).
